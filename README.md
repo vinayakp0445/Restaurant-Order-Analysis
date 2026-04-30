@@ -1,7 +1,7 @@
 # Restaurant Operations Analysis 🍽️
 
 ## 📖 Project Overview
-**Taste of the World Café** debuted a new menu at the start of the year. As the newly hired Data Analyst, the assignment was to dig into the customer data to evaluate the performance of the new menu items. The goal was to determine which items are doing well, which are not, and discover what the top-spending customers seem to like best.
+**Taste of the World Café** debuted a new menu at the start of the year. The assignment was to dig into the customer data to evaluate the performance of the new menu items. The goal was to determine which items are doing well, which are not, and discover what the top-spending customers seem to like best.
 
 ## 🎯 Objectives
 The project is broken down into three main objectives:
